@@ -1,6 +1,6 @@
 # Portfolio de Data Analyst
 
-Hola 👋 soy autodicta de Data Analytics.
+Hola 👋 soy autodidacta de Data Analytics.
 
 Actualmente estoy aprendiendo:
 - SQL
